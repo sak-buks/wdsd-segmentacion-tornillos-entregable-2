@@ -1,0 +1,52 @@
+{
+ "dataset_publico": {
+  "n": 7,
+  "porcentaje": 10.9
+ },
+ "dataset_propio": {
+  "n": 10,
+  "porcentaje": 15.6
+ },
+ "objetos_pequenos": {
+  "n": 10,
+  "porcentaje": 15.6
+ },
+ "metricas": {
+  "n": 52,
+  "porcentaje": 81.2
+ },
+ "particion": {
+  "n": 7,
+  "porcentaje": 10.9
+ },
+ "repeticiones": {
+  "n": 0,
+  "porcentaje": 0.0
+ },
+ "prueba_estadistica": {
+  "n": 2,
+  "porcentaje": 3.1
+ },
+ "prueba_entre_modelos": {
+  "n": 1,
+  "porcentaje": 1.6
+ },
+ "codigo_publico": {
+  "n": 3,
+  "porcentaje": 4.7
+ },
+ "n_estudios": 64,
+ "mediana_arquitecturas": 2.0,
+ "riesgo_total_distribucion": {
+  "1": 1,
+  "2": 6,
+  "3": 57
+ },
+ "repeticiones_y_prueba": 0,
+ "objetos_pequenos_con_prueba": 0,
+ "ids_con_prueba_estadistica": [
+  "R0019",
+  "R0024"
+ ],
+ "ids_con_repeticiones": []
+}

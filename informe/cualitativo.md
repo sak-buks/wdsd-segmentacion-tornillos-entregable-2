@@ -20,4 +20,4 @@
 - El problema de YOLOv8 aquí no es encontrar los tornillos (los encuentra) sino separar tornillos de otros objetos pequeños y redondos, coherente con su F1 más bajo en tornillos pequeños (RQ3) y con el subentrenamiento a 6 épocas.
 - El grupo 9 falla por contraste: los tornillos casi no se distinguen del fondo. Eso apunta al dato, no a la arquitectura (los 13 modelos fallan ahí).
 
-**Límites.** Cuatro imágenes elegidas por nosotros, una semilla: ilustran, no prueban. La taxonomía de errores con ≥ 100 casos (enunciado §12.3) está pendiente.
+**Límites.** Cuatro imágenes elegidas por nosotros, una semilla: ilustran, no prueban. La taxonomía de errores con todos los casos de los tres mejores (enunciado §12.3) está en el capítulo 5.6; la clasifica por reglas, y la revisión manual queda pendiente.

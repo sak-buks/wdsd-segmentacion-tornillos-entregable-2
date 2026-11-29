@@ -24,7 +24,7 @@ Una **amenaza a la validez** es una razón por la que una conclusión podría se
 
 - El F1 con IoU ≥ 0,5 es poco exigente con el borde; el AP (0,5–0,95) da una imagen distinta (réplica: AP50 0,737, AP 0,288).
 - El F1 por grupo pesa igual cada escena, no cada tornillo.
-- Errores de anotación: no medimos el techo de anotación (re-anotación pendiente), así que parte de los "errores compartidos" podría ser ruido de etiqueta.
+- Errores de anotación: el techo usado (F1 0,9995, acuerdo COCO frente a PNG del E1) es optimista y no hay re-anotación independiente (capítulo 5.6), así que parte de los "errores compartidos" y de los FP de fondo podría ser ruido de etiqueta.
 - Los mapas de oclusión (80 px) localizan la zona, no el rasgo.
 
 ## Validez externa (¿se generaliza?)

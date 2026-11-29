@@ -13,6 +13,10 @@ parts:
     chapters:
       - file: informe/literatura
         title: "2. Revisión de literatura y Top 10"
+      - file: informe/extraccion
+        title: "2.1 Hoja de extracción y calidad"
+      - file: informe/modelos_top10
+        title: "2.2 Análisis por modelo, matriz y gap"
       - file: ENTRENAMIENTO_E2
         title: "3. Protocolo de entrenamiento"
       - file: results/e2/prueba_humo/README
@@ -35,6 +39,8 @@ parts:
         title: "5.4 Análisis cualitativo"
       - file: informe/amenazas
         title: "5.5 Amenazas a la validez"
+      - file: informe/techo_errores
+        title: "5.6 Techo de desempeño y taxonomía de errores"
       - file: informe/conclusiones
         title: "6. Conclusiones"
   - caption: Anexos

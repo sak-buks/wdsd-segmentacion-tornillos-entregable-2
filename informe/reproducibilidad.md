@@ -73,7 +73,7 @@ Los pesos entrenados no se versionan.
 | Versiones de software, hardware y determinismo documentados | 🟡 | Entornos congelados y commits de los repos oficiales. Hardware: RTX 3060 y 3050. El determinismo en GPU no está garantizado: ultralytics corre en modo determinista y MMDetection no (`deterministic=False`) |
 | Pruebas de las Tablas A, B y C con p exactos, ajustados, IC y tamaños de efecto | 🟡 | Todos los valores están en el cap. 4; falta el formato de la plantilla A.3 |
 | Familias de comparaciones y corrección múltiple declaradas a priori | ✅ | Preregistro §5: Holm con m = 10 para RQ1, Benjamini–Hochberg para RQ3 |
-| Techo de desempeño estimado y distancia γ | ❌ | Requiere re-anotar una muestra (pendiente del equipo) |
+| Techo de desempeño estimado y distancia γ | 🟡 | γ = 0,27 con el techo del E1 (acuerdo COCO frente a PNG, optimista), capítulo 5.6; falta re-anotación independiente |
 | Modelos con arquitectura no definida (búsqueda en dos fases) | — | Los 13 modelos tienen arquitectura publicada |
 | Arquitectura ganadora elegida solo con validación | — | Igual que el anterior; el mejor baseline se eligió con val |
 | Robustez con ≥ 3 niveles; interpretabilidad con fidelidad y estabilidad | ✅ | Cap. 5 (13 modelos, 3 niveles) y cap. 5.3 |

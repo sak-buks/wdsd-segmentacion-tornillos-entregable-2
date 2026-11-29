@@ -1,32 +1,39 @@
 # Alcance y pendientes
 
-Estado del informe al 2026-11-24. Este libro presenta lo que ya está hecho y verificado; lo que falta se lista aquí con el mismo criterio con que el enunciado del E2 lo exige, para que ningún faltante quede implícito.
+Estado del informe al 2026-11-28 (versión de entrega). Este libro presenta lo que está hecho y verificado. Lo que falta se lista aquí con el mismo criterio con que lo exige el enunciado del E2, para que ningún faltante quede implícito.
 
 ## Hecho (con evidencia en el repositorio)
 
-- Revisión de literatura, PRISMA y Top 10 (`literatura/e2/`).
-- Preregistro (`preregistro_E2.md`), prueba de humo y piloto de tiempo (`results/e2/prueba_humo/`).
-- Búsqueda de hiperparámetros: 42 corridas, 14 modelos × 3 tasas (`results/e2/busqueda.csv`).
-- Corridas finales: 70 de 70 (14 modelos × semillas 42–46) más la máscara vacía, sin fallos técnicos, todas en la misma GPU (`results/e2/corridas.csv`).
-- Análisis estadístico de RQ1 y RQ2, Friedman con Nemenyi y todos los pares con Benjamini–Hochberg (`analisis_e2.py`, `results/e2/analisis/`, notebook de resultados).
-- RQ4 (brecha entre entrenamiento y validación con IC por grupo, con dos definiciones de F1), curvas por época y declaración de subentrenamiento (`analisis_rq4.py`, secciones 4.8 y 4.9).
-- Análisis exploratorios (capítulo 5): RQ3 por tercil de área, calibración del score, robustez a ruido y desenfoque, latencia y FLOPs de los 13 modelos (9 con una sola semilla), costo de entrenamiento de todos y tamaños de efecto de RQ1. Además: calibración completa (ECE adaptativo, Brier, pendiente e intercepto, temperature scaling y Platt), índice de robustez, δ de Cliff y probabilidad de superioridad, descomposición de la varianza con modelo mixto, frontera de Pareto, errores compartidos con ensambles, e incertidumbre predictiva con cobertura en los tres mejores (`analisis_extra2_e2.py`).
-- Ablación de Mask R-CNN (15 corridas), prueba de sanidad con etiquetas permutadas, auditoría de fuga de la partición agrupada (§10.1) y paper guía con réplica parcial y verificación de su limitación (§5): capítulos 5.1 y 5.2.
-- Interpretabilidad de los tres mejores (mapas de oclusión, con fidelidad y estabilidad entre semillas): capítulo 5.3.
-- Registro de la búsqueda, configuración elegida y entornos de las 70 corridas, con la regla de selección de tasa verificada (capítulo 3.2).
-- Fecha del preregistro: tag `e2-preregistro` en el repositorio del E1, con el mismo hash de archivo que este repositorio (portada).
+- **Literatura:**
+  - revisión, PRISMA y Top 10 (`literatura/e2/`);
+  - hoja de extracción y valoración de calidad de los 64 estudios (capítulo 2.1);
+  - ficha de cada modelo con DOI verificado, diagrama, formulación, innovación, costo y sesgo de reporte (capítulo 2.2);
+  - tabla de preentrenamiento, matriz comparativa, tendencias y gap refutable (capítulo 2.2).
+- **Preregistro** (`preregistro_E2.md`), prueba de humo y piloto de tiempo (`results/e2/prueba_humo/`).
+- **Búsqueda de hiperparámetros:** 42 corridas, 14 modelos × 3 tasas (`results/e2/busqueda.csv`).
+- **Corridas finales:** 70 de 70 (14 modelos × semillas 42–46), más la máscara vacía (`results/e2/corridas.csv`).
+- **Análisis confirmatorio:** RQ1, RQ2 y RQ4, Friedman con Nemenyi y pares con Benjamini–Hochberg (capítulo 4).
+- **Exploratorios** (capítulo 5):
+  - RQ3, calibración completa, robustez, latencia, FLOPs, costo, tamaños de efecto, varianza, Pareto, errores compartidos e incertidumbre;
+  - ablación, sanidad, auditoría de fuga, paper guía, interpretabilidad y análisis cualitativo;
+  - amenazas a la validez.
+- **Techo de desempeño y taxonomía de errores:** γ = 0,27 con el techo del E1, y 4720 errores de los tres mejores clasificados por reglas (capítulo 5.6).
+- **Reproducibilidad:**
+  - resumen estructurado;
+  - checklist del Apéndice B;
+  - prueba de entorno limpio;
+  - fechado del preregistro (tag `e2-preregistro` del repositorio del E1).
 
 ## Pendiente
 
 | Tema | Estado |
 |---|---|
-| Hoja de extracción y valoración de calidad de los 64 estudios incluidos (§3.1 del enunciado) | No existe |
-| Referencia con DOI, diagrama, formulación e innovación de cada modelo; FLOPs; matriz comparativa; hueco de investigación (§3.3 y §3.4) | No existe |
-| Tabla de preentrenamiento por modelo (la declaración de que Cascade, MS R-CNN, PointRend, Mask2Former y CondInst corren en MMDetection ya está en el README) | Tabla pendiente de redactar |
-| Resumen estructurado y discusión de amenazas a la validez | No hechos |
-| Techo de desempeño con reanotación y taxonomía de errores (§12) | No hechos (la incertidumbre predictiva y los errores compartidos sí: capítulo 5) |
-| Prueba de entorno limpio, Dockerfile opcional y checklist del Apéndice B | No hechas |
-| Presentación oral | No hecha |
+| Re-anotación independiente de una submuestra, para un techo de desempeño no optimista (§12.1) | No hecha: el equipo no tiene un segundo anotador. Se usa el techo del E1 y se declara optimista |
+| Revisión manual de una muestra estratificada de errores (§12.3), para separar tornillos sin anotar de fondo real | No hecha. La taxonomía se asigna por reglas geométricas |
+| Kappa de Cohen del cribado y de la extracción (§3.1) | No aplica: hubo un solo revisor. Se declara |
+| Extracción desde el texto completo de los 64 estudios | No hecha: la extracción usa título y resumen |
+| Dockerfile (opcional en el E2) | No hecho. El E3 sí lo tiene |
+| Presentación oral | Se hace en la sustentación |
 
 ## Qué se sabe que limita las conclusiones
 

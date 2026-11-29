@@ -384,6 +384,5 @@ Con 6 épocas YOLOv8 pierde 0,21 frente al E1; Mask R-CNN casi no cambia. La com
 
 ## Lo que no se hizo
 
-- Interpretabilidad (mapas de activación o análisis cualitativo de errores).
-- Ablación, prueba de sanidad, auditoría de fuga y paper guía: están en los capítulos siguientes (5.1 y 5.2).
-- Taxonomía de errores con etiquetado manual y techo de desempeño con reanotación.
+- Interpretabilidad, ablación, sanidad, auditoría de fuga, paper guía y análisis cualitativo: están en los capítulos siguientes (5.1 a 5.4).
+- Techo de desempeño y taxonomía de errores por reglas: capítulo 5.6. Falta la re-anotación independiente y la revisión manual de una muestra de errores.

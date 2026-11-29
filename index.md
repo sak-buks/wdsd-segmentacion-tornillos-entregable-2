@@ -3,7 +3,7 @@
 **Autores:** Ivan Berrio, Jose David Castillo y Jaime Besada. **Entregable 2**, Deep Learning.
 
 ```{note}
-**Estado: informe en construcción (2026-11-24).** Terminados: revisión de literatura, Top 10, preregistro, entrenamiento (70 corridas finales), análisis estadístico de RQ1, RQ2 y RQ4, y exploratorios (RQ3, calibración, robustez, latencia, varianza, Pareto, errores compartidos e incertidumbre). Lo que falta está listado sin omisiones en [Alcance y pendientes](informe/pendientes.md). El Entregable 1 sigue publicado en su propio libro y no se modificó.
+**Estado: versión de entrega (2026-11-28).** Todas las secciones del enunciado tienen su capítulo. Lo que no se pudo hacer (re-anotación independiente, revisión manual de errores, presentación oral) está listado sin omisiones en [Alcance y pendientes](informe/pendientes.md). El Entregable 1 sigue publicado en su propio libro y no se modificó.
 ```
 
 ## Propósito
@@ -47,10 +47,10 @@ Familias: R = dos etapas, P = prototipos (YOLO), K = kernels dinámicos, Q = con
 ## Cómo recorrer el libro
 
 1. [Preregistro](preregistro_E2.md): lo que se fijó antes de entrenar.
-2. [Revisión de literatura y Top 10](informe/literatura.md): PRISMA, puntaje y selección.
+2. [Revisión de literatura y Top 10](informe/literatura.md): PRISMA, puntaje y selección; [hoja de extracción y calidad](informe/extraccion.md); [análisis por modelo, matriz comparativa y gap](informe/modelos_top10.md).
 3. [Protocolo de entrenamiento](ENTRENAMIENTO_E2.md), [prueba de humo](results/e2/prueba_humo/README.md) y [búsqueda, configuración y registro de corridas](notebooks/registro_e2).
 4. [Benchmark e inferencia estadística](notebooks/resultados_e2): definiciones de cada prueba, tablas y figuras.
-5. [Análisis exploratorios](informe/exploratorios.md): tamaño del tornillo (RQ3), calibración, robustez, latencia, varianza, Pareto, errores compartidos, incertidumbre y presupuesto de épocas.
+5. [Análisis exploratorios](informe/exploratorios.md): tamaño del tornillo (RQ3), calibración, robustez, latencia, varianza, Pareto, errores compartidos, incertidumbre y presupuesto de épocas; ablación, sanidad, fuga, paper guía, interpretabilidad, análisis cualitativo, amenazas, y [techo de desempeño y taxonomía de errores](informe/techo_errores.md).
 6. [Conclusiones](informe/conclusiones.md).
 7. Anexos: [alcance y pendientes](informe/pendientes.md) y [reproducibilidad](informe/reproducibilidad.md).
 

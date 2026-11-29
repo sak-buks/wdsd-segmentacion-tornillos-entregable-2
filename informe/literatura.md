@@ -31,3 +31,5 @@ Lista larga de 26 modelos con el puntaje `0.25 C + 0.15 R + 0.25 D + 0.20 I + 0.
 | 10 | CondInst | K | 2020 | 86 | 0.167 | 0.333 | 0.409 | 1.0 | 0.5 | **0.469** |
 
 Además del Top 10 se entrenan los tres modelos base del E1 (Mask R-CNN, YOLOv8n-seg y SOLOv2), un baseline no profundo (regresión logística por píxel) y un baseline trivial (máscara vacía). Modelos muy citados que quedaron fuera (SAM, RTMDet, YOLACT, Mask DINO, CenterMask, SOLO, BlendMask y PolarMask) están justificados al final del registro de búsquedas.
+
+La hoja de extracción y la valoración de calidad de los 64 estudios están en el [capítulo 2.1](extraccion.md). La ficha de cada modelo (DOI, diagrama, formulación, innovación, costo y sesgo de reporte), la tabla de preentrenamiento, la matriz comparativa y el gap están en el [capítulo 2.2](modelos_top10.md).

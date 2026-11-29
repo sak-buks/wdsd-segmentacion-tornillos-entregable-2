@@ -14,6 +14,7 @@ De las búsquedas en Scopus, Web of Science e IEEE Xplore (2026-11-15) a los 10 
 | 4. Mecanismos | `tabla_mecanismos_E2.md` | Capa B: 56 registros en 6 mecanismos (M1–M6) y su transferibilidad a tornillos de ~10 px. |
 | 5. Lista larga | `lista_larga_E2.csv`, `cadena_citas_originales.md` | 26 modelos: familia, citas (Scopus; Google Scholar para software sin paper), AP de máscara en COCO, implementación, filtros F1–F4. |
 | 6. Puntaje | `puntaje_e2.py` → `puntaje_E2.csv` | Puntaje y selección con las reglas fijadas antes de calcular (hoja `reglas` de `lista_larga_puntaje_E2.xlsx`). |
+| 7. Extracción | `extraccion_e2.py` → `extraccion_E2.csv`, `extraccion_resumen_E2.json` | Hoja de extracción y valoración de calidad de los 64 estudios incluidos (desde título y resumen, con revisión humana de las marcas que sostienen el gap). |
 
 ## Conteos (salida de `cribado_e2.py`)
 
@@ -64,6 +65,7 @@ Ejemplo, Mask2Former (puesto 1):
 & $PY literatura/e2/cribado_e2.py    # requiere pandas, xlrd y openpyxl
 & $PY literatura/e2/prisma_e2.py     # requiere matplotlib
 & $PY literatura/e2/puntaje_e2.py    # requiere pandas y numpy
+& $PY literatura/e2/extraccion_e2.py # requiere pandas
 ```
 
 ## Limitaciones declaradas
