@@ -27,6 +27,8 @@ parts:
     chapters:
       - file: notebooks/resultados_e2
         title: "4. Benchmark e inferencia estadística"
+      - file: informe/plantillas
+        title: "4.1 Tablas A.2 y A.3"
       - file: informe/exploratorios
         title: "5. Análisis exploratorios"
       - file: informe/ablacion_sanidad

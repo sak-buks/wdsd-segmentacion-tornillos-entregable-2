@@ -26,7 +26,7 @@ Este anexo resume qué cubre el informe y qué decisiones de alcance condicionan
 | Taxonomía de errores (§12.3) | Se clasifican todos los errores de los tres mejores modelos con reglas geométricas fijadas antes de contar | No se separa un falso positivo de fondo real de un tornillo sin anotar |
 | Hoja de extracción (§3.1) | Se extrae de título y resumen, con revisión humana de las marcas que sostienen el gap | Un 0 significa "no declarado en el resumen"; el gap se formula como refutable |
 | Cribado y extracción | Un solo revisor, con asistencia de IA en la lectura de título y resumen | Sin kappa de Cohen |
-| Entorno | Entornos congelados con versiones exactas, sin contenedor (opcional en el E2) | El análisis se reproduce sin GPU con `requirements_analisis.txt` |
+| Entorno | Entornos congelados con versiones exactas; `Dockerfile` y `reproducir_e2.sh` solo para el análisis | El análisis y el libro se reproducen sin GPU con un comando; el entrenamiento necesita los entornos congelados |
 
 ## Qué limita las conclusiones
 

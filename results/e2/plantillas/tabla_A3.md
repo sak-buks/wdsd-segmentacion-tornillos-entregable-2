@@ -1,0 +1,12 @@
+| Contraste | Prueba y supuestos | Diferencia e IC 95 % | Tamaño de efecto | p sin ajustar | p Holm | Decisión frente a δ = 0,20 |
+|---|---|---|---|---|---|---|
+| HTC − Mask R-CNN | Wilcoxon pareado unilateral, 14 grupos (Shapiro p = 0,087; t pareado como sensibilidad, p = 0,618) | -0,002 [-0,017, 0,012] | d pareada -0,08; r biserial -0,05 | 0,5693 | 1,0000 | Equivalente |
+| Cascade Mask R-CNN − Mask R-CNN | Wilcoxon pareado unilateral, 14 grupos (Shapiro p = 0,595; t pareado como sensibilidad, p = 0,593) | -0,002 [-0,022, 0,017] | d pareada -0,06; r biserial -0,16 | 0,6999 | 1,0000 | Equivalente |
+| MS R-CNN − Mask R-CNN | Wilcoxon pareado unilateral, 14 grupos (Shapiro p = 0,839; t pareado como sensibilidad, p = 0,846) | -0,010 [-0,027, 0,007] | d pareada -0,28; r biserial -0,34 | 0,8606 | 1,0000 | Equivalente |
+| PointRend − Mask R-CNN | Wilcoxon pareado unilateral, 14 grupos (Shapiro p = 0,030; t pareado como sensibilidad, p = 0,945) | -0,025 [-0,055, -0,000] | d pareada -0,46; r biserial -0,47 | 0,9335 | 1,0000 | Equivalente |
+| YOLOv7-seg − Mask R-CNN | Wilcoxon pareado unilateral, 14 grupos (Shapiro p = 0,743; t pareado como sensibilidad, p = 0,990) | -0,088 [-0,148, -0,024] | d pareada -0,71; r biserial -0,66 | 0,9877 | 1,0000 | Equivalente |
+| CondInst − Mask R-CNN | Wilcoxon pareado unilateral, 14 grupos (Shapiro p = 0,137; t pareado como sensibilidad, p = 0,999) | -0,119 [-0,176, -0,066] | d pareada -1,08; r biserial -1,00 | 0,9993 | 1,0000 | Equivalente |
+| YOLO26-seg − Mask R-CNN | Wilcoxon pareado unilateral, 14 grupos (Shapiro p = 0,738; t pareado como sensibilidad, p = 1,000) | -0,157 [-0,212, -0,104] | d pareada -1,48; r biserial -1,00 | 0,9993 | 1,0000 | No concluyente |
+| Mask2Former − Mask R-CNN | Wilcoxon pareado unilateral, 14 grupos (Shapiro p = 0,370; t pareado como sensibilidad, p = 1,000) | -0,181 [-0,242, -0,123] | d pareada -1,56; r biserial -1,00 | 1,0000 | 1,0000 | No concluyente |
+| YOLO11-seg − Mask R-CNN | Wilcoxon pareado unilateral, 14 grupos (Shapiro p = 0,977; t pareado como sensibilidad, p = 1,000) | -0,196 [-0,251, -0,142] | d pareada -1,81; r biserial -1,00 | 1,0000 | 1,0000 | No concluyente |
+| YOLOv9-seg − Mask R-CNN | Wilcoxon pareado unilateral, 14 grupos (Shapiro p = 0,993; t pareado como sensibilidad, p = 1,000) | -0,321 [-0,408, -0,238] | d pareada -1,92; r biserial -1,00 | 1,0000 | 1,0000 | No concluyente |
