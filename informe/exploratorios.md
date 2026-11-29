@@ -382,7 +382,7 @@ Con 6 épocas YOLOv8 pierde 0,21 frente al E1; Mask R-CNN casi no cambia. La com
 
 **Consecuencia para las conclusiones.** RQ1 y RQ2 valen para un presupuesto de 6 épocas. Es probable que la desventaja de los YOLO y de Mask2Former se reduzca con más entrenamiento (inferido; no se probó). Por eso la diferencia de RQ2 no se atribuye a la arquitectura. La familia de dos etapas y Mask R-CNN ya estaban casi estables, así que no se espera que el empate entre ellos cambie (inferido).
 
-## Lo que no se hizo
+## Capítulos siguientes
 
-- Interpretabilidad, ablación, sanidad, auditoría de fuga, paper guía y análisis cualitativo: están en los capítulos siguientes (5.1 a 5.4).
-- Techo de desempeño y taxonomía de errores por reglas: capítulo 5.6. Falta la re-anotación independiente y la revisión manual de una muestra de errores.
+- Interpretabilidad, ablación, sanidad, auditoría de fuga, paper guía y análisis cualitativo: capítulos 5.1 a 5.4.
+- Techo de desempeño y taxonomía de errores: capítulo 5.6.

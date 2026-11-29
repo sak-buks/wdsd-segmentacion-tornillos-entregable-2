@@ -46,7 +46,7 @@ parts:
   - caption: Anexos
     chapters:
       - file: informe/pendientes
-        title: "Alcance y pendientes"
+        title: "Alcance y limitaciones"
       - file: informe/reproducibilidad
         title: "Reproducibilidad"
       - file: literatura/e2/README

@@ -2,10 +2,6 @@
 
 **Autores:** Ivan Berrio, Jose David Castillo y Jaime Besada. **Entregable 2**, Deep Learning.
 
-```{note}
-**Estado: versión de entrega (2026-11-28).** Todas las secciones del enunciado tienen su capítulo. Lo que no se pudo hacer (re-anotación independiente, revisión manual de errores, presentación oral) está listado sin omisiones en [Alcance y pendientes](informe/pendientes.md). El Entregable 1 sigue publicado en su propio libro y no se modificó.
-```
-
 ## Propósito
 
 El entregable 1 fijó una línea base con tres modelos (Mask R-CNN, YOLOv8-seg y SOLOv2) para segmentar tornillos en el WEEE Disassembly Screw Dataset (WDSD). Este entregable pregunta si modelos más recientes o más complejos de la literatura la superan. Se compara un Top 10 seleccionado con una revisión sistemática contra los modelos base, un baseline no profundo (regresión logística por píxel) y uno trivial (máscara vacía), bajo un protocolo idéntico, preregistrado y con 5 semillas por modelo.
@@ -52,7 +48,7 @@ Familias: R = dos etapas, P = prototipos (YOLO), K = kernels dinámicos, Q = con
 4. [Benchmark e inferencia estadística](notebooks/resultados_e2): definiciones de cada prueba, tablas y figuras.
 5. [Análisis exploratorios](informe/exploratorios.md): tamaño del tornillo (RQ3), calibración, robustez, latencia, varianza, Pareto, errores compartidos, incertidumbre y presupuesto de épocas; ablación, sanidad, fuga, paper guía, interpretabilidad, análisis cualitativo, amenazas, y [techo de desempeño y taxonomía de errores](informe/techo_errores.md).
 6. [Conclusiones](informe/conclusiones.md).
-7. Anexos: [alcance y pendientes](informe/pendientes.md) y [reproducibilidad](informe/reproducibilidad.md).
+7. Anexos: [alcance y limitaciones](informe/pendientes.md) y [reproducibilidad](informe/reproducibilidad.md).
 
 ## Alcance y límites de la evidencia
 

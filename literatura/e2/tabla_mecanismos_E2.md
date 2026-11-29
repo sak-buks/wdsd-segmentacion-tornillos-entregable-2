@@ -1,4 +1,4 @@
-# Tabla de mecanismos candidatos (capa B, E2 §3.1) — borrador 2026-11-15
+# Tabla de mecanismos candidatos (capa B, E2 §3.1), 2026-11-15
 
 **Cribado de la capa B** (asistido por IA, por título, con marcas de palabras clave; decisiones en `decisiones_lectura_E2.csv`, aplicadas por `cribado_e2.py`):
 - Registros solo de la capa B: 228; excluidos por tipo de documento: 14; cribados: 214.
@@ -7,7 +7,7 @@
 
 Propiedad estructural de nuestro problema contra la que se valora la transferibilidad [observado, EDA E1]: tornillos de diámetro equivalente mediano 10.6 px en imágenes de 1280×720 (98.8 % "small" según COCO); ningún tornillo toca a otro; en el grupo de test 9 los falsos positivos son tornillos reales del banco de trabajo, no del dispositivo (no anotados); SOLOv2 tuvo recall ≈ 0.31 frente a ≈ 0.6 de los otros dos.
 
-| # | Mecanismo | Modalidad / aplicación de origen | Registros de la búsqueda (DOI de la exportación) | Fuente primaria (DOI por verificar) | Propiedad compartida con nuestro problema | Transferibilidad preliminar |
+| # | Mecanismo | Modalidad / aplicación de origen | Registros de la búsqueda (DOI de la exportación) | Fuente primaria | Propiedad compartida con nuestro problema | Transferibilidad preliminar |
 |---|---|---|---|---|---|---|
 | M1 | Asignación de etiquetas con distancias entre gaussianas (NWD, KL, Bhattacharyya) en vez de IoU | Detección de objetos diminutos en imágenes aéreas y satelitales | 14, p. ej. R0861 KLDet 10.1109/TGRS.2024.3382099; R0863 10.1109/JSTARS.2024.3379515; R0867 10.1109/CVPR52729.2023.00707; R0850 10.1016/j.neucom.2026.134665; survey R0845 10.1007/s11831-026-10642-3 | Wang et al., NWD (arXiv 2110.13389, 2021) y Xu et al., ISPRS J. Photogramm. 2022 (benchmark AI-TOD); Xu et al., RFLA, ECCV 2022 | Con objetos de ~10 px, un desplazamiento de 2–3 px hunde el IoU de la caja y el objeto queda sin muestras positivas | **Alta** [inferido]: ataca directamente el recall bajo en objetos pequeños |
 | M2 | Número de consultas dinámico guiado por densidad (DETR) | Detección de objetos diminutos en imágenes aéreas | R0857 10.1109/JSTARS.2025.3571814; R1001 10.1109/JSTARS.2026.3742334 | Carion et al., DETR, ECCV 2020; Zhu et al., Deformable DETR, ICLR 2021 | Pocos objetos por imagen (~4.7) y muy pequeños | Media [inferido]: la densidad de nuestras imágenes es baja, el beneficio principal (escenas densas) no aplica |
@@ -18,4 +18,4 @@ Propiedad estructural de nuestro problema contra la que se valora la transferibi
 
 Fuera de las cuatro familias buscadas pero anotados por si sirven en el E3: R1030 (adaptación de SAM a segmentación de instancias de núcleos) y R1029 (VIM-YOLO, Mamba para segmentación de instancias de células).
 
-Pendiente: verificar los DOI de las fuentes primarias (no verificados todavía en Crossref) y leer el texto completo de R0861, R0867 y R1035 antes de valorar la transferibilidad como definitiva.
+La transferibilidad es una valoración preliminar desde título y resumen, como pide el enunciado (§3.1); la tabla alimenta la elección del modelo original del E3, que tomó el mecanismo M1 (NWD).

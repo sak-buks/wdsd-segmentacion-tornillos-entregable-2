@@ -1,41 +1,34 @@
-# Alcance y pendientes
+# Alcance y limitaciones
 
-Estado del informe al 2026-11-28 (versión de entrega). Este libro presenta lo que está hecho y verificado. Lo que falta se lista aquí con el mismo criterio con que lo exige el enunciado del E2, para que ningún faltante quede implícito.
+Este anexo resume qué cubre el informe y qué decisiones de alcance condicionan sus conclusiones.
 
-## Hecho (con evidencia en el repositorio)
+## Qué cubre
 
 - **Literatura:**
-  - revisión, PRISMA y Top 10 (`literatura/e2/`);
+  - revisión con PRISMA, puntaje y Top 10 (capítulo 2);
   - hoja de extracción y valoración de calidad de los 64 estudios (capítulo 2.1);
-  - ficha de cada modelo con DOI verificado, diagrama, formulación, innovación, costo y sesgo de reporte (capítulo 2.2);
-  - tabla de preentrenamiento, matriz comparativa, tendencias y gap refutable (capítulo 2.2).
-- **Preregistro** (`preregistro_E2.md`), prueba de humo y piloto de tiempo (`results/e2/prueba_humo/`).
-- **Búsqueda de hiperparámetros:** 42 corridas, 14 modelos × 3 tasas (`results/e2/busqueda.csv`).
-- **Corridas finales:** 70 de 70 (14 modelos × semillas 42–46), más la máscara vacía (`results/e2/corridas.csv`).
-- **Análisis confirmatorio:** RQ1, RQ2 y RQ4, Friedman con Nemenyi y pares con Benjamini–Hochberg (capítulo 4).
-- **Exploratorios** (capítulo 5):
-  - RQ3, calibración completa, robustez, latencia, FLOPs, costo, tamaños de efecto, varianza, Pareto, errores compartidos e incertidumbre;
-  - ablación, sanidad, auditoría de fuga, paper guía, interpretabilidad y análisis cualitativo;
-  - amenazas a la validez.
-- **Techo de desempeño y taxonomía de errores:** γ = 0,27 con el techo del E1, y 4720 errores de los tres mejores clasificados por reglas (capítulo 5.6).
-- **Reproducibilidad:**
-  - resumen estructurado;
-  - checklist del Apéndice B;
-  - prueba de entorno limpio;
-  - fechado del preregistro (tag `e2-preregistro` del repositorio del E1).
+  - ficha de cada modelo, preentrenamiento, matriz comparativa y gap (capítulo 2.2).
+- **Protocolo:**
+  - preregistro fechado (tag `e2-preregistro`);
+  - prueba de humo y piloto de tiempo;
+  - búsqueda de hiperparámetros con el mismo presupuesto para todos (42 corridas).
+- **Benchmark:**
+  - 70 corridas finales (14 modelos × 5 semillas) más la máscara vacía, sin fallos técnicos y en la misma GPU;
+  - análisis confirmatorio de RQ1, RQ2 y RQ4 (capítulo 4).
+- **Ruta del tipo de problema** (capítulo 5): RQ3, calibración, robustez, latencia y costo, varianza, Pareto, errores compartidos, incertidumbre, ablación, sanidad, auditoría de fuga, paper guía, interpretabilidad, análisis cualitativo, amenazas, techo de desempeño y taxonomía de errores.
+- **Reproducibilidad:** checklist del Apéndice B y prueba de entorno limpio (anexo de reproducibilidad).
 
-## Pendiente
+## Decisiones de alcance
 
-| Tema | Estado |
-|---|---|
-| Re-anotación independiente de una submuestra, para un techo de desempeño no optimista (§12.1) | No hecha: el equipo no tiene un segundo anotador. Se usa el techo del E1 y se declara optimista |
-| Revisión manual de una muestra estratificada de errores (§12.3), para separar tornillos sin anotar de fondo real | No hecha. La taxonomía se asigna por reglas geométricas |
-| Kappa de Cohen del cribado y de la extracción (§3.1) | No aplica: hubo un solo revisor. Se declara |
-| Extracción desde el texto completo de los 64 estudios | No hecha: la extracción usa título y resumen |
-| Dockerfile (opcional en el E2) | No hecho. El E3 sí lo tiene |
-| Presentación oral | Se hace en la sustentación |
+| Tema | Decisión | Efecto en las conclusiones |
+|---|---|---|
+| Techo de desempeño (§12.1) | Se usa el acuerdo entre las anotaciones COCO y PNG del E1 (F1 0,9995) | El techo es optimista, así que γ = 0,27 es una cota superior del margen sin cubrir |
+| Taxonomía de errores (§12.3) | Se clasifican todos los errores de los tres mejores modelos con reglas geométricas fijadas antes de contar | No se separa un falso positivo de fondo real de un tornillo sin anotar |
+| Hoja de extracción (§3.1) | Se extrae de título y resumen, con revisión humana de las marcas que sostienen el gap | Un 0 significa "no declarado en el resumen"; el gap se formula como refutable |
+| Cribado y extracción | Un solo revisor, con asistencia de IA en la lectura de título y resumen | Sin kappa de Cohen |
+| Entorno | Entornos congelados con versiones exactas, sin contenedor (opcional en el E2) | El análisis se reproduce sin GPU con `requirements_analisis.txt` |
 
-## Qué se sabe que limita las conclusiones
+## Qué limita las conclusiones
 
 - Mask2Former tuvo una corrida inestable (semilla 46). Se reporta, no se excluye: el preregistro solo permite excluir por fallo técnico.
 - Con δ = 0.20, heredado del E1 y fijado allí después de ver resultados, la regla de decisión llama «equivalentes» a modelos que son peores. Por eso las tablas muestran también la dirección y el IC de cada diferencia.

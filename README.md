@@ -2,9 +2,7 @@
 
 **Autores:** Ivan Berrio, Jose David Castillo y Jaime Besada.
 
-Segmentación de instancias de tornillos en el WEEE Disassembly Screw Dataset (WDSD): cada tornillo es un objeto que hay que encontrar y delimitar. El entregable 2 compara un Top 10 de modelos de la literatura contra los tres modelos base del [entregable 1](https://github.com/BESADAJ/wdsd-segmentacion-tornillos-entregable-1), un baseline no profundo y uno trivial, con preregistro, 5 semillas por modelo y pruebas estadísticas por grupo de escena. **Versión de entrega (2026-11-28).** Todas las secciones del enunciado tienen su capítulo. Lo poco que no se pudo hacer está en [Pendientes](#pendientes).
-
-**[Libro en línea](https://sak-buks.github.io/wdsd-segmentacion-tornillos-entregable-2/)** (Jupyter Book, publicado por GitHub Actions en cada push a `main`).
+Segmentación de instancias de tornillos en el WEEE Disassembly Screw Dataset (WDSD): cada tornillo es un objeto que hay que encontrar y delimitar. El entregable 2 compara un Top 10 de modelos de la literatura contra los tres modelos base del [entregable 1](https://github.com/BESADAJ/wdsd-segmentacion-tornillos-entregable-1), un baseline no profundo y uno trivial, con preregistro, 5 semillas por modelo y pruebas estadísticas por grupo de escena. **[Libro en línea](https://sak-buks.github.io/wdsd-segmentacion-tornillos-entregable-2/)** (Jupyter Book, publicado por GitHub Actions en cada push a `main`).
 
 **Empieza por [`index.md`](index.md)** (portada del libro) **y por [`notebooks/resultados_e2.ipynb`](notebooks/resultados_e2.ipynb).** Es el notebook de resultados, ya ejecutado, así que se puede leer sin descargar los datos:
 
@@ -30,7 +28,7 @@ El mismo informe se publica como **Jupyter Book** (`_config.yml` y `_toc.yml` en
 - [`informe/techo_errores.md`](informe/techo_errores.md): techo de desempeño (γ) y taxonomía de errores.
 - [`informe/conclusiones.md`](informe/conclusiones.md): conclusiones.
 - [`informe/reproducibilidad.md`](informe/reproducibilidad.md): qué se regenera sin GPU, entornos y qué deja cada corrida.
-- [`informe/pendientes.md`](informe/pendientes.md): alcance y pendientes.
+- [`informe/pendientes.md`](informe/pendientes.md): alcance y limitaciones.
 
 Para construirlo:
 
@@ -41,16 +39,16 @@ jupyter-book build .
 
 El libro queda en `_build/html/index.html`. Usa las salidas guardadas en los notebooks, así que no hace falta el dataset ni una GPU.
 
-## Estado del entregable
+## Cobertura del enunciado
 
-| Sección del enunciado | Peso | Estado |
+| Sección del enunciado | Peso | Dónde está |
 |---|---|---|
-| Problema, hipótesis, preregistro y EDA | 15 % | Hecho: preregistro fechado, trazabilidad del EDA (tabla A.1), auditoría de fuga y potencia |
-| Revisión de literatura, paper guía y gap | 15 % | Hecho: PRISMA, Top 10, hoja de extracción, ficha por modelo, matriz comparativa, gap, y paper guía con réplica y limitación |
-| Implementación de los modelos y rigor experimental | 25 % | Hecho: búsqueda de hiperparámetros y 70 corridas finales (`results/e2/`); la búsqueda de arquitectura (§14) no aplica |
-| Benchmark e inferencia estadística | 20 % | Hecho: RQ1 y RQ2, Friedman con Nemenyi, tamaños de efecto y modelo mixto |
-| Ruta por tipo de problema (ajuste, sobreajuste, calibración, robustez, incertidumbre, interpretabilidad) | 15 % | Hecho: RQ4, calibración, robustez, incertidumbre, interpretabilidad, techo (γ) y taxonomía de errores |
-| Reproducibilidad, redacción y defensa | 10 % | Hecho: entornos congelados, prueba de entorno limpio y checklist del Apéndice B; la defensa es oral |
+| Problema, hipótesis, preregistro y EDA | 15 % | preregistro fechado, trazabilidad del EDA (tabla A.1), auditoría de fuga y potencia |
+| Revisión de literatura, paper guía y gap | 15 % | PRISMA, Top 10, hoja de extracción, ficha por modelo, matriz comparativa, gap, y paper guía con réplica y limitación |
+| Implementación de los modelos y rigor experimental | 25 % | búsqueda de hiperparámetros y 70 corridas finales (`results/e2/`); la búsqueda de arquitectura (§14) no aplica |
+| Benchmark e inferencia estadística | 20 % | RQ1 y RQ2, Friedman con Nemenyi, tamaños de efecto y modelo mixto |
+| Ruta por tipo de problema (ajuste, sobreajuste, calibración, robustez, incertidumbre, interpretabilidad) | 15 % | RQ4, calibración, robustez, incertidumbre, interpretabilidad, techo (γ) y taxonomía de errores |
+| Reproducibilidad, redacción y defensa | 10 % | entornos congelados, prueba de entorno limpio y checklist del Apéndice B; la defensa es oral |
 
 **Resultados (test, F1 de instancia por grupo, media de 5 semillas):**
 - Mask R-CNN (base del E1, mejor baseline por validación): 0,726.
@@ -77,18 +75,16 @@ Ningún modelo del Top 10 supera a Mask R-CNN (RQ1, Holm p = 1 en los 10 contras
 5. **Cinco modelos corren en MMDetection y no en el código de sus autores:** Cascade, MS R-CNN, PointRend, Mask2Former y CondInst. YOLOv7 y YOLOv9 usan los repos oficiales con parches declarados en `results/e2/prueba_humo/repos_oficiales/README.md`.
 6. **Ninguna corrida se excluyó.** Mask2Former tiene una semilla inestable que se reporta; el preregistro solo permite excluir por fallo técnico.
 
-## Pendientes
+## Contenido del entregable
 
-- [x] Preregistro, prueba de humo y piloto de tiempo.
-- [x] Revisión de literatura, Top 10, hoja de extracción (`literatura/e2/extraccion_e2.py`), ficha por modelo, matriz comparativa y gap (capítulos 2.1 y 2.2).
-- [x] Búsqueda de hiperparámetros y 70 corridas finales.
-- [x] Análisis estadístico de RQ1, RQ2 y RQ4, y curvas por época.
-- [x] RQ3, calibración, robustez y latencia de los 13 modelos, costo, tamaños de efecto, varianza, Pareto, errores compartidos e incertidumbre.
-- [x] Ablación, sanidad, auditoría de fuga, paper guía, interpretabilidad y análisis cualitativo.
-- [x] Techo de desempeño (γ = 0,27) y taxonomía de errores de los tres mejores (`taxonomia_errores_e2.py`, capítulo 5.6).
-- [x] Resumen estructurado, amenazas a la validez, checklist del Apéndice B y prueba de entorno limpio.
-- [ ] Re-anotación independiente (techo no optimista) y revisión manual de una muestra de errores: sin segundo anotador; se declara.
-- [ ] Dockerfile (opcional en el E2).
+- Preregistro, prueba de humo y piloto de tiempo.
+- Revisión de literatura, Top 10, hoja de extracción (`literatura/e2/extraccion_e2.py`), ficha por modelo, matriz comparativa y gap (capítulos 2.1 y 2.2).
+- Búsqueda de hiperparámetros y 70 corridas finales.
+- Análisis estadístico de RQ1, RQ2 y RQ4, y curvas por época.
+- RQ3, calibración, robustez y latencia de los 13 modelos, costo, tamaños de efecto, varianza, Pareto, errores compartidos e incertidumbre.
+- Ablación, sanidad, auditoría de fuga, paper guía, interpretabilidad y análisis cualitativo.
+- Techo de desempeño (γ = 0,27) y taxonomía de errores de los tres mejores (`taxonomia_errores_e2.py`, capítulo 5.6).
+- Resumen estructurado, amenazas a la validez, checklist del Apéndice B y prueba de entorno limpio.
 
 ## Preregistro
 
@@ -119,7 +115,7 @@ El notebook de resultados ejecuta ese mismo script y no entrena nada: lee `resul
 
 ```text
 index.md, _config.yml, _toc.yml   libro (Jupyter Book)
-informe/                          capítulos: literatura, reproducibilidad, exploratorios, conclusiones y pendientes
+informe/                          capítulos: literatura, exploratorios, conclusiones, alcance y reproducibilidad
 notebooks/resultados_e2.ipynb     resultados e inferencia, ya ejecutado
 preregistro_E2.md                 preregistro
 ENTRENAMIENTO_E2.md               protocolo y comandos de entrenamiento

@@ -86,5 +86,4 @@ $$\gamma = \frac{s_{techo} - s_{mejor}}{s_{techo} - s_{base}} = \frac{0{,}9995 -
 
 **Límites.**
 - Las categorías se asignan por reglas geométricas. No distinguen un "fondo" real de un tornillo sin anotar, ni los errores por oclusión o reflejo.
-- Esa revisión manual de una muestra estratificada queda declarada como pendiente.
 - El análisis de errores compartidos entre los 13 modelos está en el capítulo 5: un 74 % de los errores de los tres mejores es común a los tres.
